@@ -1,0 +1,14 @@
+{
+  "name": "backend-course-2025-3",
+  "version": "1.0.0",
+  "description": "Lab 3: Node.js CLI for processing JSON datasets",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
